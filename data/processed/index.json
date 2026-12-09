@@ -1,21 +1,202 @@
 {
  "countries": {
-  "NL": {
-   "count": 2288,
-   "updated": "2026-08-28",
+  "AT": {
+   "count": 556,
+   "updated": "2026-12-09",
    "regions": {
-    "Drenthe": 202,
-    "Flevoland": 39,
+    "Burgenland": 22,
+    "Kärnten": 87,
+    "Niederösterreich": 113,
+    "Oberösterreich": 64,
+    "Salzburg": 52,
+    "Steiermark": 85,
+    "Tirol": 105,
+    "Vorarlberg": 28
+   }
+  },
+  "BE": {
+   "count": 379,
+   "updated": "2026-12-09",
+   "regions": {
+    "?": 1,
+    "Vlaanderen": 221,
+    "Wallonie": 157
+   }
+  },
+  "CH": {
+   "count": 530,
+   "updated": "2026-12-09",
+   "regions": {
+    "Aargau": 15,
+    "Appenzell Ausserrhoden": 5,
+    "Appenzell Innerrhoden": 3,
+    "Basel-Landschaft": 5,
+    "Basel-Stadt": 1,
+    "Bern/Berne": 77,
+    "Fribourg/Freiburg": 22,
+    "Genève": 5,
+    "Glarus": 15,
+    "Graubünden/Grischun/Grigioni": 81,
+    "Jura": 15,
+    "Luzern": 12,
+    "Neuchâtel": 25,
+    "Nidwalden": 3,
+    "Obwalden": 7,
+    "Schaffhausen": 3,
+    "Schwyz": 11,
+    "Solothurn": 7,
+    "St. Gallen": 26,
+    "Thurgau": 15,
+    "Ticino": 48,
+    "Uri": 15,
+    "Valais/Wallis": 54,
+    "Vaud": 40,
+    "Zug": 2,
+    "Zürich": 18
+   }
+  },
+  "DK": {
+   "count": 800,
+   "updated": "2026-12-09",
+   "regions": {
+    "Region Hovedstaden": 68,
+    "Region Midtjylland": 181,
+    "Region Nordjylland": 138,
+    "Region Sjælland": 138,
+    "Region Syddanmark": 275
+   }
+  },
+  "ES": {
+   "count": 2184,
+   "updated": "2026-12-09",
+   "regions": {
+    "Andalucía": 325,
+    "Aragón": 149,
+    "Asturias / Asturies": 109,
+    "Canarias": 65,
+    "Cantabria": 58,
+    "Castilla y León": 266,
+    "Castilla-La Mancha": 103,
+    "Catalunya": 338,
+    "Ceuta": 1,
+    "Comunidad de Madrid": 19,
+    "Comunitat Valenciana": 198,
+    "Euskadi": 83,
+    "Extremadura": 57,
+    "Galicia": 260,
+    "Illes Balears": 11,
+    "La Rioja": 16,
+    "Navarra / Nafarroa": 73,
+    "Región de Murcia": 53
+   }
+  },
+  "FR": {
+   "count": 7303,
+   "updated": "2026-12-09",
+   "regions": {
+    "?": 4,
+    "Auvergne-Rhône-Alpes": 1088,
+    "Bourgogne-Franche-Comté": 446,
+    "Bretagne": 734,
+    "Centre-Val de Loire": 360,
+    "Corse": 94,
+    "Grand Est": 562,
+    "Hauts-de-France": 320,
+    "Normandie": 410,
+    "Nouvelle-Aquitaine": 1162,
+    "Occitanie": 986,
+    "Pays de la Loire": 586,
+    "Provence-Alpes-Côte d'Azur": 508,
+    "Île-de-France": 43
+   }
+  },
+  "HR": {
+   "count": 305,
+   "updated": "2026-12-09",
+   "regions": {
+    "Bjelovarsko-bilogorska županija": 1,
+    "Dubrovačko-neretvanska županija": 34,
+    "Grad Zagreb": 2,
+    "Istarska županija": 55,
+    "Karlovačka županija": 16,
+    "Koprivničko-križevačka županija": 2,
+    "Krapinsko-zagorska županija": 1,
+    "Ličko-senjska županija": 19,
+    "Međimurska županija": 1,
+    "Požeško-slavonska županija": 1,
+    "Primorsko-goranska županija": 38,
+    "Sisačko-moslavačka županija": 4,
+    "Splitsko-dalmatinska županija": 24,
+    "Varaždinska županija": 1,
+    "Zadarska županija": 83,
+    "Zagrebačka županija": 3,
+    "Šibensko-kninska županija": 20
+   }
+  },
+  "NL": {
+   "count": 2321,
+   "updated": "2026-12-09",
+   "regions": {
+    "Drenthe": 204,
+    "Flevoland": 40,
     "Fryslân": 214,
-    "Gelderland": 375,
-    "Groningen": 107,
+    "Gelderland": 378,
+    "Groningen": 108,
     "Limburg": 141,
-    "Noord-Brabant": 229,
+    "Noord-Brabant": 240,
     "Noord-Holland": 201,
-    "Overijssel": 274,
-    "Utrecht": 66,
-    "Zeeland": 308,
-    "Zuid-Holland": 132
+    "Overijssel": 276,
+    "Utrecht": 67,
+    "Zeeland": 314,
+    "Zuid-Holland": 138
+   }
+  },
+  "NO": {
+   "count": 855,
+   "updated": "2026-12-09",
+   "regions": {
+    "Agder": 62,
+    "Akershus": 6,
+    "Buskerud": 35,
+    "Finnmark": 42,
+    "Innlandet": 76,
+    "Møre og Romsdal": 73,
+    "Nordland": 127,
+    "Oslo": 4,
+    "Rogaland": 59,
+    "Telemark": 41,
+    "Troms": 55,
+    "Trøndelag": 67,
+    "Vestfold": 35,
+    "Vestland": 134,
+    "Østfold": 39
+   }
+  },
+  "SE": {
+   "count": 1241,
+   "updated": "2026-12-09",
+   "regions": {
+    "Blekinge län": 34,
+    "Dalarnas län": 86,
+    "Gotlands län": 13,
+    "Gävleborgs län": 87,
+    "Hallands län": 54,
+    "Jämtlands län": 103,
+    "Jönköpings län": 50,
+    "Kalmar län": 87,
+    "Kronobergs län": 36,
+    "Norrbottens län": 62,
+    "Skåne län": 92,
+    "Stockholms län": 24,
+    "Södermanlands län": 22,
+    "Uppsala län": 18,
+    "Värmlands län": 68,
+    "Västerbottens län": 77,
+    "Västernorrlands län": 79,
+    "Västmanlands län": 14,
+    "Västra Götalands län": 163,
+    "Örebro län": 28,
+    "Östergötlands län": 44
    }
   }
  },
